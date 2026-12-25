@@ -77,9 +77,8 @@ details{background:#fff;border:1px solid var(--line);border-radius:16px;margin-b
 summary{cursor:pointer;padding:16px 20px;font-weight:700}
 details p{padding:0 20px 18px}
 
-footer{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;padding:40px 4% 20px;border-top:2px solid var(--blue)}
+footer{display:grid;grid-template-columns:1fr auto;gap:28px;padding:40px 4% 20px;border-top:2px solid var(--blue)}
 footer img{height:48px;mix-blend-mode:multiply;margin-bottom:10px}
-footer nav{display:flex;flex-direction:column;gap:6px}
 .social{display:flex;gap:10px;align-items:flex-start}
 .social a{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--blue);transition:.2s}
 .social a:hover{background:var(--navy);color:#fff;transform:translateY(-3px)}
