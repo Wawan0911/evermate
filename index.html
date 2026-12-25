@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evermate.id | Katalog Fashion & Kecantikan</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a href="#beranda" class="logo"><img src="images/logo.png" alt="Evermate.id"></a>
+  <button class="burger icon-btn" id="burger" aria-label="Buka menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  <nav class="menu" id="menu">
+    <a href="#beranda" class="link active">Beranda</a>
+    <div class="drop">
+      <button class="link" id="dropBtn" aria-expanded="false">Kategori <i class="fa-solid fa-chevron-down"></i></button>
+      <div class="drop-list">
+        <a href="#makeup">Make Up</a><a href="#skincare">Skincare</a>
+        <a href="#outfit-wanita">Outfit Wanita</a><a href="#outfit-pria">Outfit Pria</a>
+      </div>
+    </div>
+    <a href="#tentang" class="link">Tentang Kami</a>
+    <a href="#bantuan" class="link">Bantuan</a>
+  </nav>
+  <label class="search"><i class="fa-solid fa-magnifying-glass"></i>
+    <input type="search" id="search" placeholder="Cari produk favoritmu..." aria-label="Cari produk"></label>
+  <div class="account">
+    <button class="icon-btn" id="accBtn" aria-label="Akun" aria-expanded="false"><i class="fa-regular fa-user"></i></button>
+    <div class="acc-box" id="accBox"><strong>Hai, kamu!</strong><p>Belanja tanpa daftar akun di sini. Pesananmu diurus lewat akun Shopee.</p>
+      <a href="https://shopee.co.id/buyer/login" target="_blank" rel="noopener noreferrer">Masuk ke Shopee</a></div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="beranda">
+  <div class="hero-text">
+    <h1>Belanja lebih mudah,<br>lebih stylish di <span>evermate.id!</span></h1>
+    <p>Produk pilihan, harga terbaik, untuk kamu ♡</p>
+    <a href="#kategori" class="btn">Mulai Belanja <i class="fa-solid fa-chevron-right"></i></a>
+  </div>
+  <img class="hero-art" src="images/banner.png" alt="Tas belanja berlogo E">
+</section>
+
+<section class="cats" id="kategori">
+  <a href="#makeup" class="cat blue"><h3>Make Up</h3><p>Tampil lebih percaya diri dengan koleksi makeup terbaik!</p><i class="fa-solid fa-arrow-right"></i><img src="images/makeup/cover.png" alt=""></a>
+  <a href="#skincare" class="cat cream"><h3>Skincare</h3><p>Rawat kulitmu dengan produk skincare pilihan!</p><i class="fa-solid fa-arrow-right"></i><img src="images/skincare/cover.png" alt=""></a>
+  <a href="#outfit-wanita" class="cat lav"><h3>Outfit Wanita</h3><p>Lengkapi gayamu dengan outfit kekinian!</p><i class="fa-solid fa-arrow-right"></i><img src="images/outfit-wanita/cover.png" alt=""></a>
+  <a href="#outfit-pria" class="cat blue"><h3>Outfit Pria</h3><p>Tampil keren setiap hari!</p><i class="fa-solid fa-arrow-right"></i><img src="images/outfit-pria/cover.png" alt=""></a>
+</section>
+
+<p class="empty" id="empty" hidden>Belum ketemu. Coba kata lain, misalnya “serum” atau “jaket”.</p>
+<div id="catalog"></div>
+
+<section class="about" id="tentang">
+  <img src="images/banner.png" alt="">
+  <div><h2>Tentang Kami</h2>
+  <p>Evermate.id hadir untuk membantu kamu menemukan berbagai produk pilihan mulai dari makeup, skincare, hingga fashion pria dan wanita. Kami menghadirkan rekomendasi produk menarik dengan akses pembelian yang mudah dan praktis melalui Shopee.</p></div>
+</section>
+
+<section class="faq" id="bantuan">
+  <h2>Ada yang bisa dibantu?</h2>
+  <details name="faq"><summary>Bagaimana cara membeli produk?</summary><p>Pilih produk, klik “Lihat Produk di Shopee”, lalu selesaikan pesananmu di Shopee.</p></details>
+  <details name="faq"><summary>Apakah transaksi dilakukan melalui Shopee?</summary><p>Ya. Semua pembayaran dan pengiriman diproses di Shopee. Website ini hanya katalog.</p></details>
+  <details name="faq"><summary>Bagaimana cara melihat detail produk?</summary><p>Klik tombol pada kartu produk. Foto, varian, ukuran, dan ulasan ada di halaman Shopee.</p></details>
+  <details name="faq"><summary>Apakah link produk langsung menuju Shopee?</summary><p>Ya, setiap produk punya link sendiri yang terbuka di tab baru.</p></details>
+</section>
+</main>
+
+<footer>
+  <div><img src="images/logo.png" alt="Evermate.id"><p>Temukan produk favoritmu dan lengkapi gaya hidupmu bersama Evermate.id.</p></div>
+  <nav><a href="#beranda">Beranda</a><a href="#kategori">Kategori</a><a href="#tentang">Tentang Kami</a><a href="#bantuan">Bantuan</a></nav>
+  <div class="social">
+    <a data-social="instagram" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+    <a data-social="tiktok" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+    <a data-social="facebook" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+    <a data-social="whatsapp" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+  <small>© 2026 Evermate.id. All Rights Reserved.</small>
+</footer>
+<script src="js/products.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
