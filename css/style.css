@@ -24,7 +24,7 @@ button{background:none;border:0;cursor:pointer}
 .drop-list{left:0;min-width:180px}
 .drop-list a{display:block;padding:10px 14px;border-radius:10px}
 .drop-list a:hover{background:#eceefa}
-.open .drop-list,.acc-box.open{display:block}
+.drop.open .drop-list,.acc-box.open{display:block}
 .search{margin-left:auto;display:flex;align-items:center;gap:clamp(8px,1.6vw,26px);flex:0 1 26.8vw;min-width:0;height:clamp(40px,3.3vw,52px);padding:0 clamp(12px,1.4vw,22px);border:2px solid #dcdcec;border-radius:30px;background:#fff}
 .search i{font-size:clamp(1rem,1.5vw,1.5rem)}
 .search input{border:0;background:none;width:100%;min-width:0;outline:0;font-size:clamp(.75rem,.95vw,.95rem)}
